@@ -1,0 +1,33 @@
+{
+ "n": 5037,
+ "name": "Storyboards Chronicler",
+ "function": "storyboards chronicler with timeline, milestones, notes and retrospective",
+ "palette": "#ee964b",
+ "layout": "panel",
+ "port": 50370,
+ "defaults": [
+  38.0,
+  9.5,
+  3.0,
+  8.0
+ ],
+ "result": [
+  28.5,
+  3.56,
+  33.5,
+  25.0
+ ],
+ "inputs": [
+  "Memories to record (storyboard boards)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"20\" y=\"26\" width=\"36\" height=\"28\" rx=\"4\" fill=\"none\" stroke=\"#ee964b\" stroke-width=\"5\"/><rect x=\"64\" y=\"26\" width=\"36\" height=\"28\" rx=\"4\" fill=\"#ee964b\" opacity=\"0.35\"/><rect x=\"20\" y=\"62\" width=\"36\" height=\"28\" rx=\"4\" fill=\"#ee964b\" opacity=\"0.35\"/><rect x=\"64\" y=\"62\" width=\"36\" height=\"28\" rx=\"4\" fill=\"none\" stroke=\"#ee964b\" stroke-width=\"5\"/><path d=\"M56 40 h8 M38 54 v8 M82 54 v8\" stroke=\"#ee964b\" stroke-width=\"5\"/></svg>"
+}
